@@ -1,0 +1,6 @@
+{
+  "name": "DealMind AI",
+  "description": "Autonomous Deal Intelligence & Revenue Memory Agent with Hindsight Memory and Gemini Multi-Agent Collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
